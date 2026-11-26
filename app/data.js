@@ -1,0 +1,100 @@
+// HomeLedger seed data for the fictional Rivera household.
+// Every figure is invented for this demo: two adults, two children, one
+// salary plus a small freelance income, living in a rented three-bedroom home.
+export const CATEGORIES = [
+  'Groceries', 'Dining Out', 'Transport', 'Housing', 'Utilities',
+  'Entertainment', 'Health', 'Clothing', 'Kids', 'Household', 'Income',
+];
+
+export const CATEGORY_COLORS = {
+  Groceries: '#166534', 'Dining Out': '#d97706', Transport: '#0369a1',
+  Housing: '#7c3aed', Utilities: '#0e7490', Entertainment: '#db2777',
+  Health: '#dc2626', Clothing: '#65a30d', Kids: '#ea580c', Household: '#57534e',
+};
+
+export const SEED = {
+  month: '2026-11',
+  budgets: {
+    Groceries: 900, 'Dining Out': 220, Transport: 180, Housing: 1450,
+    Utilities: 460, Entertainment: 180, Health: 150, Clothing: 130,
+    Kids: 220, Household: 120,
+  },
+  goals: [
+    { id: 'g1', name: 'Emergency fund', target: 6000, saved: 4250, note: 'Six months of essentials, kept in a separate savings account.' },
+    { id: 'g2', name: 'Summer holiday — coast trip', target: 2400, saved: 1350, note: 'A week by the sea in July: train, guesthouse, food and ice cream.' },
+    { id: 'g3', name: 'New sofa', target: 1200, saved: 480, note: 'The old one has survived two children and one dog. Time to retire it.' },
+    { id: 'g4', name: 'Kids\u2019 bikes', target: 350, saved: 210, note: 'Two bikes for spring, so the school run becomes a ride.' },
+  ],
+  bills: [
+    { id: 'b1', name: 'Rent — 14 Maple Street', amount: 1450, dueDay: 1, autopay: true, paidMonths: ['2026-10', '2026-11'] },
+    { id: 'b2', name: 'Internet — fibre 500 Mb', amount: 79, dueDay: 5, autopay: true, paidMonths: ['2026-10', '2026-11'] },
+    { id: 'b3', name: 'Electricity', amount: 132, dueDay: 12, autopay: false, paidMonths: ['2026-10'] },
+    { id: 'b4', name: 'Water', amount: 48, dueDay: 15, autopay: true, paidMonths: ['2026-10'] },
+    { id: 'b5', name: 'Mobile phones (2 lines)', amount: 86, dueDay: 18, autopay: true, paidMonths: ['2026-10'] },
+    { id: 'b6', name: 'Gym — family membership', amount: 45, dueDay: 20, autopay: false, paidMonths: ['2026-10'] },
+    { id: 'b7', name: 'Streaming bundle', amount: 15.49, dueDay: 22, autopay: true, paidMonths: ['2026-10'] },
+    { id: 'b8', name: 'Home insurance', amount: 96, dueDay: 25, autopay: false, paidMonths: ['2026-10'] },
+  ],
+  // Monthly totals for June–September, before the transaction ledger starts.
+  history: [
+    { month: '2026-06', income: 5450, spending: 3560 },
+    { month: '2026-07', income: 6120, spending: 4210 },
+    { month: '2026-08', income: 5450, spending: 3890 },
+    { month: '2026-09', income: 5900, spending: 3720 },
+  ],
+  transactions: [
+    // October 2026 — a complete month, for comparison.
+    { id: 't101', date: '2026-10-01', description: 'Salary — Mara Rivera', category: 'Income', amount: 4800 },
+    { id: 't102', date: '2026-10-01', description: 'Rent — 14 Maple Street', category: 'Housing', amount: -1450 },
+    { id: 't103', date: '2026-10-03', description: 'GreenMart weekly shop', category: 'Groceries', amount: -142.60 },
+    { id: 't104', date: '2026-10-05', description: 'Internet — fibre 500 Mb', category: 'Utilities', amount: -79 },
+    { id: 't105', date: '2026-10-07', description: 'Bus passes (2)', category: 'Transport', amount: -96 },
+    { id: 't106', date: '2026-10-09', description: 'GreenMart weekly shop', category: 'Groceries', amount: -158.20 },
+    { id: 't107', date: '2026-10-10', description: 'Freelance — logo design', category: 'Income', amount: 620 },
+    { id: 't108', date: '2026-10-11', description: 'Pizza night — Luigis', category: 'Dining Out', amount: -46.50 },
+    { id: 't109', date: '2026-10-12', description: 'Electricity', category: 'Utilities', amount: -118 },
+    { id: 't110', date: '2026-10-14', description: 'Cinema — family film', category: 'Entertainment', amount: -38 },
+    { id: 't111', date: '2026-10-15', description: 'Water', category: 'Utilities', amount: -44 },
+    { id: 't112', date: '2026-10-16', description: 'GreenMart weekly shop', category: 'Groceries', amount: -131.75 },
+    { id: 't113', date: '2026-10-17', description: 'Kids\u2019 swimming lessons', category: 'Kids', amount: -64 },
+    { id: 't114', date: '2026-10-18', description: 'Mobile phones (2 lines)', category: 'Utilities', amount: -86 },
+    { id: 't115', date: '2026-10-20', description: 'Gym — family membership', category: 'Entertainment', amount: -45 },
+    { id: 't116', date: '2026-10-21', description: 'Dentist check-up — Leo', category: 'Health', amount: -85 },
+    { id: 't117', date: '2026-10-22', description: 'Streaming bundle', category: 'Entertainment', amount: -15.49 },
+    { id: 't118', date: '2026-10-23', description: 'GreenMart weekly shop', category: 'Groceries', amount: -149.90 },
+    { id: 't119', date: '2026-10-24', description: 'School shoes — Ana', category: 'Clothing', amount: -58 },
+    { id: 't120', date: '2026-10-25', description: 'Home insurance', category: 'Utilities', amount: -96 },
+    { id: 't121', date: '2026-10-26', description: 'Fuel — family car', category: 'Transport', amount: -52 },
+    { id: 't122', date: '2026-10-27', description: 'Takeaway — Thai', category: 'Dining Out', amount: -34.80 },
+    { id: 't123', date: '2026-10-28', description: 'Pharmacy', category: 'Health', amount: -27.40 },
+    { id: 't124', date: '2026-10-30', description: 'GreenMart weekly shop', category: 'Groceries', amount: -136.40 },
+    { id: 't125', date: '2026-10-31', description: 'Halloween pumpkins & treats', category: 'Kids', amount: -31.25 },
+    // November 2026 — the current month, still in progress.
+    { id: 't201', date: '2026-11-01', description: 'Salary — Mara Rivera', category: 'Income', amount: 4800 },
+    { id: 't202', date: '2026-11-01', description: 'Rent — 14 Maple Street', category: 'Housing', amount: -1450 },
+    { id: 't203', date: '2026-11-02', description: 'GreenMart weekly shop', category: 'Groceries', amount: -148.35 },
+    { id: 't204', date: '2026-11-03', description: 'Freelance — menu design', category: 'Income', amount: 450 },
+    { id: 't205', date: '2026-11-05', description: 'Internet — fibre 500 Mb', category: 'Utilities', amount: -79 },
+    { id: 't206', date: '2026-11-06', description: 'Bus passes (2)', category: 'Transport', amount: -96 },
+    { id: 't207', date: '2026-11-07', description: 'GreenMart weekly shop', category: 'Groceries', amount: -161.10 },
+    { id: 't208', date: '2026-11-08', description: 'Brunch — Corner Cafe', category: 'Dining Out', amount: -42.75 },
+    { id: 't209', date: '2026-11-09', description: 'Kids\u2019 swimming lessons', category: 'Kids', amount: -64 },
+    { id: 't210', date: '2026-11-10', description: 'Pharmacy — vitamins', category: 'Health', amount: -33.20 },
+    { id: 't211', date: '2026-11-11', description: 'GreenMart weekly shop', category: 'Groceries', amount: -139.80 },
+    { id: 't212', date: '2026-11-12', description: 'Electricity', category: 'Utilities', amount: -132 },
+    { id: 't213', date: '2026-11-13', description: 'Takeaway — Thai', category: 'Dining Out', amount: -38.40 },
+    { id: 't214', date: '2026-11-14', description: 'Cinema — animated film', category: 'Entertainment', amount: -41 },
+    { id: 't215', date: '2026-11-15', description: 'Water', category: 'Utilities', amount: -48 },
+    { id: 't216', date: '2026-11-16', description: 'Winter coats — kids', category: 'Clothing', amount: -112.50 },
+    { id: 't217', date: '2026-11-17', description: 'GreenMart weekly shop', category: 'Groceries', amount: -152.60 },
+    { id: 't218', date: '2026-11-18', description: 'Mobile phones (2 lines)', category: 'Utilities', amount: -86 },
+    { id: 't219', date: '2026-11-19', description: 'Fuel — family car', category: 'Transport', amount: -48 },
+    { id: 't220', date: '2026-11-20', description: 'Gym — family membership', category: 'Entertainment', amount: -45 },
+    { id: 't221', date: '2026-11-21', description: 'Board games — family night', category: 'Entertainment', amount: -29.99 },
+    { id: 't222', date: '2026-11-22', description: 'Streaming bundle', category: 'Entertainment', amount: -15.49 },
+    { id: 't223', date: '2026-11-23', description: 'GreenMart weekly shop', category: 'Groceries', amount: -144.25 },
+    { id: 't224', date: '2026-11-24', description: 'School trip — Ana', category: 'Kids', amount: -45 },
+    { id: 't225', date: '2026-11-25', description: 'Home insurance', category: 'Utilities', amount: -96 },
+    { id: 't226', date: '2026-11-26', description: 'Bakery — birthday cake', category: 'Groceries', amount: -18.90 },
+  ],
+};
